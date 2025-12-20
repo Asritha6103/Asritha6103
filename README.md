@@ -1,4 +1,4 @@
-## Hi there I am Asritha Kasibhatta 👋
+## Hi there I am Asritha 👋
 
 <!--
 **Asritha6103/Asritha6103** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
